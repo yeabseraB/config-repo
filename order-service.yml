@@ -2,10 +2,14 @@ server:
   port: 8082
 
 spring:
+  application:
+    name: order-service
+
   datasource:
     url: jdbc:mysql://localhost:3306/enterprise_db
     username: ${DB_USERNAME:root}
-    password: ${yeab1997SERA@}
+    password: ${Db_password}
+
   jpa:
     hibernate:
       ddl-auto: update
