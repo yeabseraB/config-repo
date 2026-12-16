@@ -1,11 +1,16 @@
+
 server:
   port: 8081
 
 spring:
+  application:
+    name: customer-service
+
   datasource:
     url: jdbc:mysql://localhost:3306/enterprise_db
     username: ${DB_USERNAME:root}
     password: ${yeab1997SERA@}
+
   jpa:
     hibernate:
       ddl-auto: update
