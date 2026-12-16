@@ -9,7 +9,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/enterprise_db
     username: ${DB_USERNAME:root}
-    password: ${DB_password}
+    password: ${DB_PASSWORD}
 
   jpa:
     hibernate:
